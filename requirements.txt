@@ -1,0 +1,5 @@
+cfgzip[xgrammar]
+torch
+transformers
+datasets
+tqdm
